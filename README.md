@@ -1,79 +1,130 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# Medical App
 
-# Getting Started
+A cross-platform medical application built with React Native for Android and iOS, designed to manage patient records, appointments, and provide telemedicine features.
 
->**Note**: Make sure you have completed the [React Native - Environment Setup](https://reactnative.dev/docs/environment-setup) instructions till "Creating a new application" step, before proceeding.
+## Features
 
-## Step 1: Start the Metro Server
+- **Patient Management**: Add, view, and delete patient records
+- **Appointment Scheduling**: Schedule and manage appointments linked to patients
+- **Health Records**: Placeholder for patient health record tracking
+- **Telemedicine**: Placeholder for video consultations and remote care
+- **Offline Support**: Basic offline data storage capabilities
+- **Notifications**: Framework for push notifications (extensible)
 
-First, you will need to start **Metro**, the JavaScript _bundler_ that ships _with_ React Native.
+## Technology Stack
 
-To start Metro, run the following command from the _root_ of your React Native project:
+- **React Native 0.76.1**: Cross-platform mobile development
+- **TypeScript**: Type-safe JavaScript
+- **React Navigation**: Navigation and routing
+- **Zustand**: Lightweight state management
+- **@react-native-picker/picker**: Native picker components
 
+## Project Structure
+
+```
+MedicalApp/
+├── src/
+│   ├── screens/          # App screens/pages
+│   │   ├── Home.tsx      # Dashboard screen
+│   │   ├── Patients.tsx  # Patient management
+│   │   ├── Appointments.tsx # Appointment scheduling
+│   │   ├── Records.tsx   # Health records (placeholder)
+│   │   ├── Telemedicine.tsx # Telemedicine (placeholder)
+│   │   └── Profile.tsx   # User profile (placeholder)
+│   ├── components/       # Reusable UI components
+│   └── stores/          # Zustand state management
+│       ├── patientStore.ts
+│       └── appointmentStore.ts
+├── android/             # Android native code
+├── ios/                 # iOS native code
+└── package.json         # Dependencies and scripts
+```
+
+## Installation
+
+1. Clone the repository:
 ```bash
-# using npm
+git clone <repository-url>
+cd MedicalApp
+```
+
+2. Install dependencies:
+```bash
+npm install
+```
+
+3. Set up React Native environment (follow [official guide](https://reactnative.dev/docs/environment-setup)):
+   - Android: Android Studio with SDK
+   - iOS: Xcode (macOS required)
+
+## Running the App
+
+### Android
+```bash
+npx react-native run-android
+```
+
+### iOS
+```bash
+npx react-native run-ios
+```
+
+### Metro Bundler (required background process)
+```bash
 npm start
-
-# OR using Yarn
-yarn start
 ```
 
-## Step 2: Start your Application
+## Usage
 
-Let Metro Bundler run in its _own_ terminal. Open a _new_ terminal from the _root_ of your React Native project. Run the following command to start your _Android_ or _iOS_ app:
+The app features a bottom tab navigator with the following sections:
 
-### For Android
+1. **Home**: Dashboard with app overview
+2. **Patients**: Manage patient records
+3. **Appointments**: Schedule and view appointments
+4. **Records**: Health record management (placeholder)
+5. **Telemedicine**: Video calling features (placeholder)
+6. **Profile**: User settings and information (placeholder)
 
-```bash
-# using npm
-npm run android
+## Contributing
 
-# OR using Yarn
-yarn android
-```
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
 
-### For iOS
+## Future Enhancements
 
-```bash
-# using npm
-npm run ios
+- Authentication system (login/signup)
+- Real backend integration (Node.js + MongoDB)
+- Real-time notifications
+- Advanced telemedicine (WebRTC integration)
+- Offline data synchronization
+- Health record attachments (images/docs)
+- Calendar integration
+- Push notifications
+- Multilingual support
 
-# OR using Yarn
-yarn ios
-```
+## Prerequisites
 
-If everything is set up _correctly_, you should see your new app running in your _Android Emulator_ or _iOS Simulator_ shortly provided you have set up your emulator/simulator correctly.
+- Node.js >= 18
+- Java JDK 11+ (for Android)
+- Android Studio (for Android builds)
+- Xcode (for iOS builds, macOS only)
 
-This is one way to run your app — you can also run it directly from within Android Studio and Xcode respectively.
+## Troubleshooting
 
-## Step 3: Modifying your App
+- **Android Build Issues**: Ensure Android SDK is properly configured
+- **iOS Build Issues**: Make sure CocoaPods is installed and pods are updated
+- **Metro Issues**: Clear Metro cache with `npx react-native start --reset-cache`
 
-Now that you have successfully run the app, let's modify it.
+## License
 
-1. Open `App.tsx` in your text editor of choice and edit some lines.
-2. For **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Developer Menu** (<kbd>Ctrl</kbd> + <kbd>M</kbd> (on Window and Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (on macOS)) to see your changes!
+This project is licensed under the MIT License - see the LICENSE file for details.
 
-   For **iOS**: Hit <kbd>Cmd ⌘</kbd> + <kbd>R</kbd> in your iOS Simulator to reload the app and see your changes!
+## Acknowledgments
 
-## Congratulations! :tada:
-
-You've successfully run and modified your React Native App. :partying_face:
-
-### Now what?
-
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [Introduction to React Native](https://reactnative.dev/docs/getting-started).
-
-# Troubleshooting
-
-If you can't get this to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
-
-# Learn More
-
-To learn more about React Native, take a look at the following resources:
-
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+- Built with React Native
+- Inspired by modern telemedicine solutions
+- State management powered by Zustand
+- Navigation handled by React Navigation
